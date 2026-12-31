@@ -26,19 +26,11 @@
 
 
     <!-- COPYRIGHT -->
-        <div class="footer-copyright">
+            <div class="footer-copyright">
       <div class="container py-2 footer-bottom-bar">
         <div class="footer-brand-copy">
           &copy; UNIVERSITAS ANDALAS
         </div>
-        <nav class="footer-bottom-nav" aria-label="Footer navigasi">
-          <a href="{{ url('/profil') }}" class="a-navbar">PROFIL</a>
-          <a href="{{ url('/kegiatan') }}" class="a-navbar">KEGIATAN</a>
-          <a href="{{ url('/pelatihan') }}" class="a-navbar">Pelatihan</a>
-          <a href="{{ url('/publikasi') }}" class="a-navbar">PUBLIKASI</a>
-          <a href="{{ url('/arsip') }}" class="a-navbar">Arsip</a>
-          <a href="{{ route('login') }}" class="a-navbar">LOGIN</a>
-        </nav>
       </div>
     </div>
 

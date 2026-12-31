@@ -1,5 +1,6 @@
 <header id="header" class="header-compact">
     <nav class="navbar navbar-default topbar">
+        <div class="container topbar-inner"><a href="{{ route('login') }}" class="topbar-login">LOGIN</a></div>
         <div class="container">
             <div class="header-options">
             </div>

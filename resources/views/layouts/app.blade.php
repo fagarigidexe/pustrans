@@ -25,7 +25,37 @@
   html, body { overflow-x: hidden !important; max-width: 100vw !important; }
 
   /* Topbar dark hijau terpisah di atas */
-  #header .topbar { background-color: var(--pt-dark) !important; border: none !important; min-height: 28px !important; height: 28px !important; margin: 0 !important; padding: 0 !important; }
+    #header .topbar {
+    background-color: var(--pt-dark) !important;
+    border: none !important;
+    min-height: 32px !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 4px 0 !important;
+    display: flex !important;
+    align-items: center !important;
+  }
+  #header .topbar-inner {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-items: center !important;
+  }
+  #header .topbar-login {
+    color: #ffffff !important;
+    font-size: 11.5px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.06em !important;
+    text-decoration: none !important;
+    padding: 2px 8px !important;
+    border-radius: 4px !important;
+    transition: background-color 0.2s ease, color 0.2s ease !important;
+  }
+  #header .topbar-login:hover,
+  #header .topbar-login:focus {
+    background-color: rgba(255, 255, 255, 0.14) !important;
+    color: var(--pt-accent) !important;
+  }
 
   /* Bar utama header: hijau seidentitas, lebih lega atas-bawah */
   header, #header, nav.navbar, .navbar {
@@ -160,40 +190,15 @@
     padding-bottom: 40px !important;
   }
   .footer-copyright { background-color: var(--pt-dark) !important; color: #ffffff !important; padding-top: 8px !important; padding-bottom: 8px !important; min-height: 36px !important; }
-      .footer-copyright .container,
+        .footer-copyright .container,
   .footer-bottom-bar {
     display: flex !important;
-    justify-content: space-between !important;
+    justify-content: flex-start !important;
     align-items: center !important;
-    gap: 16px !important;
-    flex-wrap: wrap !important;
   }
   .footer-brand-copy {
-    margin-right: auto !important;
     text-align: left !important;
     white-space: nowrap !important;
-  }
-  .footer-bottom-nav {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: flex-end !important;
-    gap: 6px !important;
-    flex-wrap: wrap !important;
-    margin-left: auto !important;
-  }
-  .footer-bottom-nav .a-navbar,
-  .footer-copyright a {
-    color: #ffffff !important;
-    text-decoration: none !important;
-    padding: 4px 10px !important;
-    border-radius: 6px !important;
-    white-space: nowrap !important;
-    transition: background-color 0.2s ease, color 0.2s ease !important;
-  }
-  .footer-bottom-nav .a-navbar:hover,
-  .footer-copyright a:hover {
-    background-color: rgba(255, 255, 255, 0.14) !important;
-    color: var(--pt-accent) !important;
   }
   .footer-copyright a,
   .footer-copyright .a-navbar {
