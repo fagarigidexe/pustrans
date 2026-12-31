@@ -25,12 +25,7 @@
   html, body { overflow-x: hidden !important; max-width: 100vw !important; }
 
   /* Topbar dark hijau terpisah di atas */
-  #header .topbar {
-    background-color: var(--pt-dark) !important;
-    border: none !important;
-    min-height: 38px !important;
-    margin: 0 !important;
-  }
+  #header .topbar { background-color: var(--pt-dark) !important; border: none !important; min-height: 28px !important; height: 28px !important; margin: 0 !important; padding: 0 !important; }
 
   /* Bar utama header: hijau seidentitas, lebih lega atas-bawah */
   header, #header, nav.navbar, .navbar {
@@ -164,17 +159,22 @@
     padding-top: 40px !important;
     padding-bottom: 40px !important;
   }
-  .footer-copyright {
-    background-color: var(--pt-dark) !important;
-    color: #ffffff !important;
-    padding-top: 12px !important;
-    padding-bottom: 12px !important;
-  }
-  .footer-copyright .container {
+  .footer-copyright { background-color: var(--pt-dark) !important; color: #ffffff !important; padding-top: 8px !important; padding-bottom: 8px !important; min-height: 36px !important; }
+    .footer-copyright .container {
     display: flex !important;
     justify-content: space-between !important;
     align-items: center !important;
     gap: 12px !important;
+  }
+  .footer-copyright .text-start {
+    text-align: left !important;
+    justify-content: flex-start !important;
+    margin-right: auto !important;
+  }
+  .footer-copyright .text-end {
+    text-align: right !important;
+    justify-content: flex-end !important;
+    margin-left: auto !important;
   }
   .footer-copyright a,
   .footer-copyright .a-navbar {
