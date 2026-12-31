@@ -2,8 +2,11 @@
 
 namespace App\Http\Controllers;
 
+use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
-use Illuminate\\Http\\Request;\r\nuse Illuminate\\Support\\Facades\\Log;\r\nuse Illuminate\\Support\\Facades\\Schema;\r\nuse Throwable;
+use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Schema;
+use Throwable;
 
 class ArtikelController extends Controller
 {
