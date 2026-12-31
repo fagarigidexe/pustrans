@@ -1,15 +1,15 @@
 <?php
 
-ini_set('display_errors', '1');
-error_reporting(E_ALL);
-
 try {
-    foreach ([
-        '/tmp/storage/framework/views',
-        '/tmp/storage/framework/cache/data',
-        '/tmp/storage/framework/sessions',
-        '/tmp/bootstrap/cache',
-    ] as $dir) {
+    foreach (
+        [
+            '/tmp/storage/framework/views',
+            '/tmp/storage/framework/cache/data',
+            '/tmp/storage/framework/sessions',
+            '/tmp/storage/bootstrap/cache',
+            '/tmp/storage/logs',
+        ] as $dir
+    ) {
         if (!is_dir($dir)) {
             mkdir($dir, 0777, true);
         }
@@ -17,6 +17,13 @@ try {
 
     $_ENV['APP_STORAGE'] = '/tmp/storage';
     $_SERVER['APP_STORAGE'] = '/tmp/storage';
+    putenv('APP_STORAGE=/tmp/storage');
+
+    if (empty($_ENV['LOG_CHANNEL']) && empty(getenv('LOG_CHANNEL'))) {
+        $_ENV['LOG_CHANNEL'] = 'stderr';
+        $_SERVER['LOG_CHANNEL'] = 'stderr';
+        putenv('LOG_CHANNEL=stderr');
+    }
 
     require __DIR__ . '/../public/index.php';
 } catch (Throwable $e) {
