@@ -393,3 +393,21 @@ main img,
   object-fit: cover;
   display: block;
 }
+/* === Pustrans Vercel visual clamp === */
+header, nav, .navbar {
+    position: relative;
+    z-index: 50;
+    background: #fff;
+}
+section img:not(.poster-webinar):not([class*="poster"]) {
+    max-width: 100%;
+    height: auto;
+}
+.webinar-section img,
+.webinar-banner img,
+[class*="webinar"] img {
+    max-height: 360px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
