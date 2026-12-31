@@ -23,8 +23,12 @@
   .navbar-brand { display: inline-flex !important; align-items: center !important; gap: 10px !important; float: none !important; height: auto !important; padding: 8px 0 !important; visibility: visible !important; opacity: 1 !important; color: #0b2c5d !important; text-decoration: none !important; }
   .navbar-brand img { display: inline-block !important; visibility: visible !important; opacity: 1 !important; height: 44px !important; width: auto !important; max-width: none !important; flex: 0 0 auto !important; object-fit: contain !important; }
   .navbar-brand span { display: inline-block !important; font-size: 13px !important; line-height: 1.25 !important; font-weight: 600 !important; color: #0b2c5d !important; white-space: nowrap !important; }
-  main { position: relative !important; z-index: 1 !important; clear: both !important; display: block !important; }
-  .custom-slide { display: flex !important; align-items: stretch !important; min-height: 340px !important; height: auto !important; overflow: hidden !important; visibility: visible !important; opacity: 1 !important; }
+  main { position: relative !important; z-index: 1 !important; clear: both !important; display: block !important; width: 100% !important; }
+  .swiper, .swiper-container { width: 100% !important; max-width: 100% !important; overflow: hidden !important; position: relative !important; }
+  .swiper-wrapper { display: flex !important; align-items: stretch !important; }
+  .swiper-slide { flex: 0 0 100% !important; width: 100% !important; max-width: 100% !important; height: auto !important; display: flex !important; }
+  .custom-slide { display: flex !important; align-items: stretch !important; width: 100% !important; min-height: 340px !important; height: auto !important; overflow: hidden !important; visibility: visible !important; opacity: 1 !important; }
+  .slide-text { flex: 1 1 40% !important; min-width: 0 !important; }
   .slide-media { flex: 1 1 60% !important; min-width: 0 !important; overflow: hidden !important; }
   .slide-media img { width: 100% !important; height: 100% !important; max-height: 420px !important; object-fit: cover !important; display: block !important; }
   .webinar-section { position: relative !important; z-index: 1 !important; overflow: hidden !important; background-image: linear-gradient(135deg, #0b2c5d 0%, #13468f 100%) !important; }
