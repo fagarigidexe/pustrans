@@ -104,11 +104,11 @@
                                 </a>
 
                                 <p class="text-muted">
-                                    {{ \Carbon\Carbon::parse($a->tanggal)->translatedFormat('d F Y') }}
+                                    {{ !empty($a->tanggal) ? \Carbon\Carbon::parse($a->tanggal)->translatedFormat('d F Y') : '-' }}
                                 </p>
 
                                 <p>
-                                    {{ Str::limit($a->isi, 120) }}
+                                    {{ \Illuminate\Support\Str::limit((string) ($a->isi ?? ''), 120) }}
                                 </p>
 
                             </div>
