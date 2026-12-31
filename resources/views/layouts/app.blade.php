@@ -18,13 +18,14 @@
 <style id="pustrans-vercel-final-lock">
   html, body { overflow-x: hidden !important; max-width: 100vw !important; }
   header, nav, .navbar { position: relative !important; z-index: 999 !important; background: #ffffff !important; padding-bottom: 8px !important; }
-  .navbar-brand { display: inline-flex !important; align-items: center !important; gap: 8px !important; margin-bottom: 4px !important; }
-  .navbar-brand img, .navbar img, nav img, header img { max-height: 54px !important; width: auto !important; max-width: 150px !important; object-fit: contain !important; }
+  .navbar-brand { display: inline-flex !important; align-items: center !important; gap: 8px !important; visibility: visible !important; opacity: 1 !important; }
+  .navbar-brand img { display: inline-block !important; visibility: visible !important; opacity: 1 !important; max-height: 54px !important; width: auto !important; max-width: 180px !important; object-fit: contain !important; }
   .custom-slide { display: flex !important; align-items: stretch !important; min-height: 340px !important; max-height: 420px !important; overflow: hidden !important; }
   .slide-media { flex: 1 1 60% !important; min-width: 0 !important; overflow: hidden !important; }
   .slide-media img { width: 100% !important; height: 100% !important; max-height: 420px !important; object-fit: cover !important; display: block !important; }
   .webinar-section { position: relative !important; z-index: 1 !important; overflow: hidden !important; background-image: linear-gradient(135deg, #0b2c5d 0%, #13468f 100%) !important; }
   .webinar-section img, .webinar-section .webinar-img { max-height: 420px !important; max-width: 100% !important; width: auto !important; height: auto !important; object-fit: contain !important; }
+  footer, .footer { position: relative !important; z-index: 10 !important; display: block !important; visibility: visible !important; opacity: 1 !important; }
   @media (max-width: 991px) {
     .custom-slide { flex-direction: column !important; max-height: none !important; height: auto !important; }
     .slide-media img { max-height: 260px !important; }
