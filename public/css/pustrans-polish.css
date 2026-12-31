@@ -117,8 +117,7 @@ header,
     border-radius: 0 !important;
     box-shadow: 0 -12px 0 #0f3b26 !important;
 }
-
-/* Kecilkan tinggi/area wallpaper hijau muda di bawah strip LOGIN (tanpa kecilkan teks) */
+/* Kecilkan tinggi wallpaper hijau tanpa memotong menu nav & dropdown */
 header,
 .navbar,
 .site-header,
@@ -126,10 +125,10 @@ header,
 .header-wallpaper {
     min-height: 0 !important;
     height: auto !important;
-    max-height: 82px !important;
-    padding-top: 6px !important;
-    padding-bottom: 6px !important;
-    overflow: hidden !important;
+    max-height: none !important;
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+    overflow: visible !important;
     border-top: 0 !important;
     box-shadow: none !important;
 }
@@ -137,6 +136,18 @@ header,
 header img,
 .navbar img,
 .site-header img {
-    max-height: 46px !important;
+    max-height: 40px !important;
     width: auto !important;
+}
+
+header nav,
+.navbar-nav,
+.navbar .nav-item,
+.navbar .nav-link,
+header nav a {
+    display: inline-flex !important;
+    align-items: center;
+    visibility: visible !important;
+    opacity: 1 !important;
+    white-space: nowrap;
 }
