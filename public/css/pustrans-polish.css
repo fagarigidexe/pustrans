@@ -1,113 +1,50 @@
-/* Pustrans UI Polish - slim green bars, right-aligned slider photos, zero borders */
-.top-login-bar,
+/* Pustrans UI Polish - targeted top strip, compact green header, clean slider (footer untouched) */
+
+/* 1. Strip dark hijau paling atas (LOGIN): rata penuh, tipis */
 .topbar-login,
-.top-strip {
-    padding: 2px 14px !important;
-    font-size: 0.7rem !important;
-    line-height: 1.2 !important;
+.top-login-bar,
+.top-strip,
+.login-bar {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 5px 20px !important;
+    background-color: #0b2d1f !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
 }
 
+/* 2. Header hijau utama: kecilkan tinggi & padding saja */
 header,
 .navbar,
 .site-header {
-    min-height: 48px !important;
-    padding-top: 4px !important;
-    padding-bottom: 4px !important;
-    border: none !important;
-    box-shadow: none !important;
+    min-height: 54px !important;
+    padding-top: 6px !important;
+    padding-bottom: 6px !important;
 }
 
 .navbar .nav-link,
 header nav a {
-    font-size: 0.76rem;
-    padding: 0.25rem 0.48rem;
+    font-size: 0.78rem;
+    padding: 0.28rem 0.5rem;
     white-space: nowrap;
 }
 
-/* Kecilkan padding hijau muda atas & bawah section hero/slider */
-section[class*="hero"],
-section[class*="slider"],
-.hero-section,
-.slider-section {
-    padding-top: 14px !important;
-    padding-bottom: 14px !important;
-    border: none !important;
-    box-shadow: none !important;
-}
-
-/* Hilangkan garis/frame pada slider dan gambar */
-.carousel,
-.carousel-inner,
-.carousel-item,
-.swiper,
-.swiper-wrapper,
-.swiper-slide,
-.hero-slider,
-.slider-box {
-    border: none !important;
-    outline: none !important;
-    box-shadow: none !important;
-}
-
-/* Foto slider rata kanan & bersih tanpa garis */
-.carousel-item .row,
-.carousel-item .slide-flex,
-.slide-content {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-}
-
+/* 3. Slider: foto utuh tanpa garis kasar, tombol tetap di dalam */
 .carousel-item img,
 .swiper-slide img,
-.hero-slider img,
-.slide-poster {
-    margin-left: auto !important;
-    margin-right: 0 !important;
+.hero-slider img {
     max-width: 100%;
-    max-height: 340px;
+    max-height: 360px;
     object-fit: contain !important;
-    object-position: right center !important;
+    object-position: center;
+    margin: 0 auto;
     border: none !important;
-    outline: none !important;
     box-shadow: none !important;
-    background: transparent !important;
-    border-radius: 0 !important;
 }
 
-/* Tombol prev/next tetap bersih tanpa ring/border */
 .carousel-control-prev,
 .carousel-control-next {
-    width: 36px;
-    border: none !important;
-    box-shadow: none !important;
-    opacity: 0.8;
-}
-
-/* Kecilkan bar/footer hijau di bawah */
-footer,
-.footer,
-.site-footer {
-    background-color: #0f3626 !important;
-    padding-top: 16px !important;
-    padding-bottom: 16px !important;
-    border: none !important;
-    box-shadow: none !important;
-}
-/* Bar LOGIN paling atas: 100% lebar penuh, dark hijau rata kiri-kanan */
-body > div:first-child:has(a[href*="login"]),
-.login-top-bar,
-.topbar-login,
-.top-login-bar,
-.top-strip {
-    display: flex !important;
-    align-items: center !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    margin: 0 !important;
-    padding: 8px 20px !important;
-    background-color: #0b2d1f !important;
-    border-radius: 0 !important;
-    box-shadow: none !important;
+    width: 40px;
+    opacity: 0.85;
 }
