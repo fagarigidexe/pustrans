@@ -72,10 +72,10 @@ header nav a {
     width: 40px;
     opacity: 0.85;
 }
-/* Tutup garis/celah hijau muda di atas & bawah strip LOGIN */
+/* Kembalikan latar utama halaman ke putih, lalu tutup garis hijau muda di atas/bawah LOGIN saja */
 html,
 body {
-    background-color: #0b2d1f !important;
+    background-color: #ffffff !important;
     margin-top: 0 !important;
     padding-top: 0 !important;
 }
@@ -84,26 +84,19 @@ body {
 .top-login-bar,
 .top-strip,
 .login-bar {
+    position: relative !important;
+    z-index: 20 !important;
     background-color: #0b2d1f !important;
-    border-top: 1px solid #0b2d1f !important;
-    border-bottom: 1px solid #0b2d1f !important;
-    box-shadow: 0 -2px 0 #0b2d1f, 0 2px 0 #0b2d1f !important;
+    border-top: 2px solid #0b2d1f !important;
+    border-bottom: 2px solid #0b2d1f !important;
+    box-shadow: 0 -4px 0 #0b2d1f, 0 4px 0 #0b2d1f !important;
 }
 
 header,
 .navbar,
 .site-header {
+    position: relative !important;
+    z-index: 10 !important;
     border-top: 0 !important;
     box-shadow: none !important;
-}
-
-/* Hilangkan garis pemisah vertikal/border di tengah slider */
-.carousel-inner,
-.carousel-inner *,
-.swiper-wrapper,
-.swiper-wrapper *,
-.hero-slider,
-.hero-slider * {
-    border-left-color: transparent !important;
-    border-right-color: transparent !important;
 }
