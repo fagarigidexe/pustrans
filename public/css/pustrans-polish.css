@@ -1,110 +1,141 @@
-/* 1. Header hijau tipis & rapat */
+/* 1. Header hijau lebih ringkas */
+.top-login-bar,
 .topbar-login,
 .top-strip {
-    padding: 4px 16px !important;
+    padding: 4px 18px !important;
     font-size: 0.72rem !important;
 }
 
 header,
 .navbar,
 .site-header {
-    min-height: 58px !important;
+    min-height: 54px !important;
     padding-top: 6px !important;
     padding-bottom: 6px !important;
 }
 
 .navbar-brand,
-.site-brand,
-.brand-text {
-    font-size: 0.85rem !important;
+.site-brand {
+    font-size: 0.84rem !important;
     line-height: 1.15 !important;
 }
 
 .navbar .nav-link,
-header nav a,
-.nav-item > a {
-    font-size: 0.78rem !important;
-    padding: 0.3rem 0.5rem !important;
-    letter-spacing: 0.03em;
+header nav a {
+    font-size: 0.76rem !important;
+    padding: 0.25rem 0.45rem !important;
     white-space: nowrap;
 }
 
-/* 2. Container slider: penuh rapi, tidak mepet panah */
+/* 2. Slider penuh 100% & tidak ada ruang putih kosong */
 .hero-slider,
 .carousel,
 .swiper,
 section[class*="slider"] .container,
 section[class*="hero"] .container {
-    max-width: 1180px;
+    max-width: 1180px !important;
 }
 
 .carousel-inner,
 .swiper-wrapper,
 .slider-box {
+    position: relative !important;
+    width: 100% !important;
     border-radius: 12px !important;
     overflow: hidden !important;
-    background: radial-gradient(circle at 70% 50%, #245c43 0%, #102a1f 100%) !important;
-    min-height: clamp(260px, 34vw, 390px);
-    max-height: 410px;
+    background: linear-gradient(120deg, #1b6b4a 0%, #145339 58%, #0d3826 100%) !important;
+    min-height: clamp(270px, 34vw, 380px) !important;
+    max-height: 390px !important;
 }
 
-/* Layout slide: teks di kiri, poster utuh tanpa terpotong di kanan */
-.carousel-item,
-.swiper-slide,
-.slide-row {
-    min-height: clamp(260px, 34vw, 390px);
-    max-height: 410px;
+.carousel-item.active,
+.carousel-item-next,
+.carousel-item-prev,
+.swiper-slide {
+    width: 100% !important;
+    height: clamp(270px, 34vw, 380px) !important;
+}
+
+/* Paksa slide pakai 2 kolom (teks kiri, poster kanan) bila ada konten */
+.carousel-item .row,
+.carousel-item > div,
+.slide-content {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 18px 48px !important;
+    gap: 24px !important;
 }
 
 .carousel-item img,
 .swiper-slide img,
-.hero-slider img,
-.slide-poster {
-    width: 100% !important;
+.hero-slider img {
+    width: auto !important;
+    max-width: 100% !important;
     height: 100% !important;
-    max-height: 380px !important;
+    max-height: 340px !important;
     object-fit: contain !important;
-    object-position: center !important;
-    padding: 10px 36px;
-    background: transparent !important;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.14);
 }
 
-/* Jauhkan tombol prev/next agar tidak menabrak konten */
+/* Pastikan tombol prev/next tetap di dalam frame slider */
+.carousel-control-prev,
+.carousel-control-next,
+.swiper-button-prev,
+.swiper-button-next {
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 38px !important;
+    height: 38px !important;
+    border-radius: 999px !important;
+    background: rgba(9, 36, 25, 0.65) !important;
+    opacity: 0.95 !important;
+    z-index: 10 !important;
+}
+
 .carousel-control-prev,
 .swiper-button-prev {
-    left: 6px !important;
-    width: 34px !important;
-    opacity: 0.85;
+    left: 10px !important;
 }
 
 .carousel-control-next,
 .swiper-button-next {
-    right: 6px !important;
-    width: 34px !important;
-    opacity: 0.85;
+    right: 10px !important;
 }
 
-/* 3. Samakan aksen section bawah agar tidak tabrakan biru vs hijau */
-section[class*="webinar"],
-.webinar-section,
-.bg-primary-dark,
-[style*="background: #163a6d"],
-[style*="background-color: #163a6d"] {
+/* 3. Samakan bar/section bawah agar tidak biru kontras */
+footer,
+.footer,
+.site-footer,
+section[class*="footer"],
+[class*="bg-blue"],
+[class*="navy"] {
     background-color: #0f3626 !important;
 }
 
 @media (max-width: 991.98px) {
     .carousel-inner,
-    .swiper-wrapper,
-    .carousel-item,
+    .carousel-item.active,
     .swiper-slide {
-        min-height: 220px;
-        max-height: 260px;
+        min-height: 240px !important;
+        max-height: 300px !important;
+        height: auto !important;
+    }
+
+    .carousel-item .row,
+    .carousel-item > div,
+    .slide-content {
+        flex-direction: column !important;
+        padding: 16px 38px !important;
+        gap: 12px !important;
     }
 
     .carousel-item img,
     .swiper-slide img {
-        max-height: 230px !important;
-        padding: 8px 28px;
+        max-height: 210px !important;
     }
 }
