@@ -241,6 +241,7 @@
     color: #ffffff !important;
   }
 </style>
+    <link rel="stylesheet" href="{{ asset('css/pustrans-polish.css') }}">
 </head>
 
 <body>

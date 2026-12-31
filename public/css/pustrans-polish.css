@@ -1,0 +1,88 @@
+/* Pustrans UI Polish: compact nav, tighter hero wallpaper, uniform slider */
+header,
+.navbar,
+.topbar,
+nav[class*="nav"] {
+    min-height: 56px;
+}
+
+.navbar .nav-link,
+header nav a,
+.nav-item > a {
+    font-size: 0.82rem;
+    padding: 0.35rem 0.55rem;
+    white-space: nowrap;
+}
+
+.navbar-brand,
+.brand-title,
+.site-brand {
+    font-size: 0.92rem;
+    line-height: 1.15;
+    max-width: 260px;
+}
+
+/* Kecilkan padding & tinggi wallpaper / hero */
+.hero,
+.hero-section,
+.banner,
+.wallpaper,
+.jumbotron,
+section[class*="hero"],
+section[class*="banner"] {
+    padding-top: 28px !important;
+    padding-bottom: 28px !important;
+    min-height: unset !important;
+    max-height: 360px;
+    overflow: hidden;
+}
+
+/* Slider foto 100% bersih & seragam walau ukuran asli beda-beda */
+.carousel,
+.swiper,
+.hero-slider,
+.slider-wrapper,
+[class*="slider"] .carousel-inner,
+[class*="slider"] .swiper-wrapper {
+    width: 100%;
+    max-height: clamp(240px, 38vw, 420px);
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.carousel-item,
+.swiper-slide,
+.slide-item {
+    width: 100%;
+    height: clamp(240px, 38vw, 420px);
+    overflow: hidden;
+}
+
+.carousel-item img,
+.swiper-slide img,
+.slide-item img,
+.hero-slider img,
+section[class*="slider"] img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center 25%;
+    display: block;
+}
+
+@media (max-width: 991.98px) {
+    .navbar .nav-link,
+    header nav a {
+        font-size: 0.8rem;
+        padding: 0.3rem 0.45rem;
+    }
+
+    .carousel,
+    .swiper,
+    .hero-slider,
+    .carousel-item,
+    .swiper-slide {
+        max-height: 240px;
+        height: 240px;
+    }
+}
