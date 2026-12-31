@@ -7,8 +7,8 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('img/Logo_Unand.png') }}?v=4">
-    <link rel="shortcut icon" type="image/png" href="{{ asset('img/Logo_Unand.png') }}?v=4">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://pustrans.vercel.app/img/Logo_Unand.png?v=5">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://pustrans.vercel.app/img/Logo_Unand.png?v=5">
 
     <link rel="stylesheet" href="{{ asset('css/responsive.css') }}">
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
@@ -20,10 +20,10 @@
   html, body { overflow-x: hidden !important; max-width: 100vw !important; }
   header, nav, .navbar { position: relative !important; z-index: 999 !important; background: #ffffff !important; }
   .navbar-header { display: flex !important; align-items: center !important; float: none !important; width: auto !important; }
-  .navbar-brand { display: inline-flex !important; align-items: center !important; gap: 10px !important; float: none !important; height: auto !important; padding-top: 8px !important; padding-bottom: 8px !important; visibility: visible !important; opacity: 1 !important; color: #0b2c5d !important; text-decoration: none !important; }
-  .navbar-brand img { display: inline-block !important; visibility: visible !important; opacity: 1 !important; height: 46px !important; width: auto !important; max-width: none !important; flex: 0 0 auto !important; object-fit: contain !important; }
+  .navbar-brand { display: inline-flex !important; align-items: center !important; gap: 10px !important; float: none !important; height: auto !important; padding: 8px 0 !important; visibility: visible !important; opacity: 1 !important; color: #0b2c5d !important; text-decoration: none !important; }
+  .navbar-brand img { display: inline-block !important; visibility: visible !important; opacity: 1 !important; height: 44px !important; width: auto !important; max-width: none !important; flex: 0 0 auto !important; object-fit: contain !important; }
   .navbar-brand span { display: inline-block !important; font-size: 13px !important; line-height: 1.25 !important; font-weight: 600 !important; color: #0b2c5d !important; white-space: nowrap !important; }
-  main { position: relative !important; z-index: 1 !important; clear: both !important; }
+  main { position: relative !important; z-index: 1 !important; clear: both !important; display: block !important; }
   .custom-slide { display: flex !important; align-items: stretch !important; min-height: 340px !important; height: auto !important; overflow: hidden !important; visibility: visible !important; opacity: 1 !important; }
   .slide-media { flex: 1 1 60% !important; min-width: 0 !important; overflow: hidden !important; }
   .slide-media img { width: 100% !important; height: 100% !important; max-height: 420px !important; object-fit: cover !important; display: block !important; }
