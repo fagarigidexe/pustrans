@@ -100,3 +100,28 @@ header,
     border-top: 0 !important;
     box-shadow: none !important;
 }
+
+/* Tutup garis hijau muda yang nyelip di atas/pinggir strip LOGIN */
+body > header,
+body > .top-wrapper,
+.header-wrapper,
+.topbar-login,
+.top-login-bar,
+.top-strip,
+.login-bar {
+    border-radius: 0 !important;
+    background-color: #0b2d1f !important;
+}
+
+/* Samakan tepi atas/kiri/kanan bar LOGIN agar tidak ada selipan warna */
+.topbar-login::before,
+.top-login-bar::before,
+.top-strip::before,
+.login-bar::before {
+    content: "";
+    position: absolute;
+    inset: -2px -4px auto -4px;
+    height: 4px;
+    background: #0b2d1f;
+    pointer-events: none;
+}
