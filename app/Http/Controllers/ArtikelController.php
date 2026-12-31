@@ -3,17 +3,30 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Support\Facades\DB;
-use Illuminate\Http\Request;
+use Illuminate\\Http\\Request;\r\nuse Illuminate\\Support\\Facades\\Log;\r\nuse Illuminate\\Support\\Facades\\Schema;\r\nuse Throwable;
 
 class ArtikelController extends Controller
 {
     // PUBLIC INDEX - menampilkan daftar artikel (untuk front page ataupun halaman artikel saja)
     public function index()
     {
-        $artikel = DB::table('berita')
-            ->where('tipe', 'artikel')
-            ->latest('tanggal')
-            ->get();
+        $artikel = collect();
+
+        try {
+            if (Schema::hasTable('berita')) {
+                $query = DB::table('berita');
+
+                if (Schema::hasColumn('berita', 'tipe')) {
+                    $query->where('tipe', 'artikel');
+                }
+
+                $artikel = Schema::hasColumn('berita', 'tanggal')
+                    ? $query->latest('tanggal')->get()
+                    : $query->latest()->get();
+            }
+        } catch (Throwable $e) {
+            Log::warning('ArtikelController@index fallback triggered: ' . $e->getMessage());
+        }
 
         return view('pages.artikel', compact('artikel'));
     }
@@ -21,10 +34,21 @@ class ArtikelController extends Controller
     // PUBLIC SHOW - single artikel detail
     public function show($id)
     {
-        $artikel = DB::table('berita')
-            ->where('tipe', 'artikel')
-            ->where('id', $id)
-            ->first();
+        $artikel = null;
+
+        try {
+            if (Schema::hasTable('berita')) {
+                $query = DB::table('berita')->where('id', $id);
+
+                if (Schema::hasColumn('berita', 'tipe')) {
+                    $query->where('tipe', 'artikel');
+                }
+
+                $artikel = $query->first();
+            }
+        } catch (Throwable $e) {
+            Log::warning('ArtikelController@show fallback triggered: ' . $e->getMessage());
+        }
 
         if (! $artikel) {
             abort(404);
