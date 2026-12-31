@@ -100,28 +100,40 @@ header,
     border-top: 0 !important;
     box-shadow: none !important;
 }
-
-/* Tutup garis hijau muda yang nyelip di atas/pinggir strip LOGIN */
-body > header,
-body > .top-wrapper,
-.header-wrapper,
+/* Strip paling atas (LOGIN): full-width hijau tua pekat sesuai sampel */
 .topbar-login,
 .top-login-bar,
 .top-strip,
 .login-bar {
+    position: relative !important;
+    z-index: 30 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 3px 18px !important;
+    background: #0f3b26 !important;
+    background-image: none !important;
+    border: 0 !important;
     border-radius: 0 !important;
-    background-color: #0b2d1f !important;
+    box-shadow: 0 -8px 0 #0f3b26 !important;
 }
 
-/* Samakan tepi atas/kiri/kanan bar LOGIN agar tidak ada selipan warna */
-.topbar-login::before,
-.top-login-bar::before,
-.top-strip::before,
-.login-bar::before {
-    content: "";
-    position: absolute;
-    inset: -2px -4px auto -4px;
-    height: 4px;
-    background: #0b2d1f;
-    pointer-events: none;
+/* Header hijau di bawahnya: lebih kecil/ramping */
+header,
+.navbar,
+.site-header {
+    position: relative !important;
+    z-index: 20 !important;
+    min-height: 44px !important;
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+    border-top: 0 !important;
+    box-shadow: none !important;
+}
+
+.navbar .nav-link,
+header nav a {
+    font-size: 0.75rem !important;
+    padding: 0.2rem 0.45rem !important;
+    white-space: nowrap;
 }
