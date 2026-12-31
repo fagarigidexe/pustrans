@@ -160,21 +160,40 @@
     padding-bottom: 40px !important;
   }
   .footer-copyright { background-color: var(--pt-dark) !important; color: #ffffff !important; padding-top: 8px !important; padding-bottom: 8px !important; min-height: 36px !important; }
-    .footer-copyright .container {
+      .footer-copyright .container,
+  .footer-bottom-bar {
     display: flex !important;
     justify-content: space-between !important;
     align-items: center !important;
-    gap: 12px !important;
+    gap: 16px !important;
+    flex-wrap: wrap !important;
   }
-  .footer-copyright .text-start {
-    text-align: left !important;
-    justify-content: flex-start !important;
+  .footer-brand-copy {
     margin-right: auto !important;
+    text-align: left !important;
+    white-space: nowrap !important;
   }
-  .footer-copyright .text-end {
-    text-align: right !important;
+  .footer-bottom-nav {
+    display: flex !important;
+    align-items: center !important;
     justify-content: flex-end !important;
+    gap: 6px !important;
+    flex-wrap: wrap !important;
     margin-left: auto !important;
+  }
+  .footer-bottom-nav .a-navbar,
+  .footer-copyright a {
+    color: #ffffff !important;
+    text-decoration: none !important;
+    padding: 4px 10px !important;
+    border-radius: 6px !important;
+    white-space: nowrap !important;
+    transition: background-color 0.2s ease, color 0.2s ease !important;
+  }
+  .footer-bottom-nav .a-navbar:hover,
+  .footer-copyright a:hover {
+    background-color: rgba(255, 255, 255, 0.14) !important;
+    color: var(--pt-accent) !important;
   }
   .footer-copyright a,
   .footer-copyright .a-navbar {
