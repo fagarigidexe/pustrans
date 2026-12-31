@@ -367,3 +367,29 @@ ol {
 .footer-copyright a:hover {
     color: #ff6600;
 }
+
+/* === Vercel/Home render guard (no-touch on existing rules) === */
+#header,
+.navbar {
+  position: relative;
+  z-index: 50;
+  background: #ffffff;
+}
+
+main img,
+.slide img,
+.carousel img,
+.hero img,
+.webinar img {
+  max-width: 100%;
+  height: auto;
+}
+
+.slide img,
+.carousel img,
+.hero img {
+  width: 100%;
+  max-height: 460px;
+  object-fit: cover;
+  display: block;
+}
