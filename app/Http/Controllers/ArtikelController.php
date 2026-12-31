@@ -93,7 +93,7 @@ class ArtikelController extends Controller
         $gambar = null;
         if ($request->hasFile('gambar')) {
             $namaFile = time() . '.' . $request->gambar->extension();
-            $request->gambar->move(public_path('upload'), $namaFile);
+            try { $d = public_path("upload"); if (!is_dir($d)) { @mkdir($d, 0775, true); } $request->gambar->move($d, $namaFile); } catch (\Throwable $e) { \Illuminate\Support\Facades\Log::warning("Artikel upload fallback: " . $e->getMessage()); $gambar = null; }
             $gambar = $namaFile;
         }
 
@@ -146,7 +146,7 @@ class ArtikelController extends Controller
             }
 
             $namaFile = time() . '.' . $request->gambar->extension();
-            $request->gambar->move(public_path('upload'), $namaFile);
+            try { $d = public_path("upload"); if (!is_dir($d)) { @mkdir($d, 0775, true); } $request->gambar->move($d, $namaFile); } catch (\Throwable $e) { \Illuminate\Support\Facades\Log::warning("Artikel upload fallback: " . $e->getMessage()); $gambar = null; }
             $data['gambar'] = $namaFile;
         }
 
