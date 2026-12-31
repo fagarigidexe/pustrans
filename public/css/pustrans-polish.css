@@ -1,38 +1,97 @@
-/* Pustrans UI Polish - safe baseline */
+/* Pustrans UI Polish - slim green bars, right-aligned slider photos, zero borders */
+.top-login-bar,
+.topbar-login,
+.top-strip {
+    padding: 2px 14px !important;
+    font-size: 0.7rem !important;
+    line-height: 1.2 !important;
+}
+
 header,
 .navbar,
 .site-header {
-    min-height: 58px !important;
+    min-height: 48px !important;
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+    border: none !important;
+    box-shadow: none !important;
 }
 
 .navbar .nav-link,
 header nav a {
-    font-size: 0.8rem;
-    padding: 0.32rem 0.55rem;
+    font-size: 0.76rem;
+    padding: 0.25rem 0.48rem;
     white-space: nowrap;
 }
 
-/* Jaga foto slider tetap utuh tanpa potong kasar */
+/* Kecilkan padding hijau muda atas & bawah section hero/slider */
+section[class*="hero"],
+section[class*="slider"],
+.hero-section,
+.slider-section {
+    padding-top: 14px !important;
+    padding-bottom: 14px !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Hilangkan garis/frame pada slider dan gambar */
+.carousel,
+.carousel-inner,
+.carousel-item,
+.swiper,
+.swiper-wrapper,
+.swiper-slide,
+.hero-slider,
+.slider-box {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Foto slider rata kanan & bersih tanpa garis */
+.carousel-item .row,
+.carousel-item .slide-flex,
+.slide-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
 .carousel-item img,
 .swiper-slide img,
-.hero-slider img {
+.hero-slider img,
+.slide-poster {
+    margin-left: auto !important;
+    margin-right: 0 !important;
     max-width: 100%;
-    max-height: 360px;
+    max-height: 340px;
     object-fit: contain !important;
-    object-position: center;
-    margin: 0 auto;
+    object-position: right center !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    border-radius: 0 !important;
 }
 
-/* Tombol prev/next tetap di dalam slider */
+/* Tombol prev/next tetap bersih tanpa ring/border */
 .carousel-control-prev,
 .carousel-control-next {
-    width: 40px;
-    opacity: 0.85;
+    width: 36px;
+    border: none !important;
+    box-shadow: none !important;
+    opacity: 0.8;
 }
 
-/* Samakan warna footer/section bawah bila terlalu kontras */
+/* Kecilkan bar/footer hijau di bawah */
 footer,
 .footer,
 .site-footer {
     background-color: #0f3626 !important;
+    padding-top: 16px !important;
+    padding-bottom: 16px !important;
+    border: none !important;
+    box-shadow: none !important;
 }
