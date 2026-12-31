@@ -1,0 +1,369 @@
+/*================ ini bagian NAVBAR MENU SAMPAI 1 - 280 ================= */
+
+:root {
+    --biru-tua: #006a4e;
+    --biru-gelap: #0b3d2e;
+    --putih: #ffffff;
+    --hitam: #0b3d2e;
+}
+html {
+    font-family: Arial, sans-serif;
+    -ms-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+}
+body {
+    margin: 0;
+}
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+ul,
+ol {
+    margin-top: 0;
+    margin-bottom: 11.5px;
+}
+.container {
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.container:before,
+.container:after {
+    content: " ";
+    display: table;
+}
+.container:after {
+    clear: both;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1000;
+    display: none;
+    float: left;
+    min-width: 160px;
+    padding: 5px 0;
+    margin: 2px 0 0;
+    list-style: none;
+    font-size: 14px;
+    text-align: left;
+    background-color: #121f33;
+    border: 1px solid #121f33;
+    border-radius: 1px;
+    -webkit-box-shadow: 0 5px 5px rgba(0, 0, 0, 0.13);
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.13);
+    background-clip: padding-box;
+}
+/*=============== SUB  MENU =======*/
+.dropdown-menu > li > a {
+    display: block;
+    padding: 10px 30px;
+    clear: both;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.71429;
+    color: #fff;
+    white-space: nowrap;
+    transition:
+        color 0.1s,
+        background-color 0.1s;
+}
+.dropdown-menu > li > a:hover,
+.dropdown-menu > li > a:focus {
+    text-decoration: none;
+    color: #fdcb2c;
+}
+
+.nav > li {
+    position: relative;
+    display: block;
+}
+
+.nav > li > a {
+    position: relative;
+    display: block;
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 10px 30px;
+}
+.navbar-brand {
+    float: left;
+    align-items: center !important;
+}
+.navbar-toggle {
+    position: relative;
+    float: right;
+    margin-right: 0;
+    padding: 9px 0;
+    margin-top: 7px;
+    margin-bottom: 7px;
+    background-color: transparent;
+    background-image: none;
+    border: 1px solid transparent;
+    border-radius: 1px;
+}
+.navbar-toggle .icon-bar {
+    background-color: #ffffff !important;
+    width: 22px;
+    height: 2px;
+}
+
+.navbar-toggle {
+    z-index: 9999;
+    border: none !important;
+}
+
+.navbar-nav > li {
+    float: left;
+}
+@media (max-width: 768px) {
+    .navbar-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+#header #navbar .dropdown-menu,
+#header .topbar .pll-parent-menu-item .dropdown-menu {
+    transform-origin: center top 0;
+    animation-fill-mode: forwards;
+    transform: scale(1, 0);
+    display: block !important;
+    opacity: 0;
+    transition:
+        -webkit-transform 0.5s ease,
+        opacity 0.2s ease;
+    -webkit-transition:
+        -webkit-transform 0.5s ease,
+        opacity 0.2s ease;
+    -moz-transition:
+        -webkit-transform 0.5s ease,
+        opacity 0.2s ease;
+}
+#header #navbar .dropdown:hover > .dropdown-menu,
+#header #navbar .menu-item-has-children:hover > .dropdown-menu,
+#header .topbar .pll-parent-menu-item:hover .dropdown-menu {
+    opacity: 1;
+    z-index: 1000;
+    transform: scale(1, 1);
+    transition:
+        -webkit-transform 0.3s ease,
+        opacity 0.2s ease 0.1s;
+    -webkit-transition:
+        -webkit-transform 0.3s ease,
+        opacity 0.2s ease 0.1s;
+    -moz-transition:
+        -webkit-transform 0.3s ease,
+        opacity 0.2s ease 0.1s;
+}
+#header .navbar-header {
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+@media (max-width: 1199px) {
+    #header .navbar-header {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+#header .navbar-brand {
+    text-decoration: none;
+    color: #fff;
+    display: flex !important;
+    width: auto;
+} /* ============BAGIAN NAVBAR LOGO DAN PUSAT TRANSPORTASI ============ */
+#header .navbar-brand img,
+#header .navbar-brand span {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 15px;
+    line-height: 1.2;
+    margin-top: 20px;
+}
+#header .navbar-brand img {
+    height: 70px;
+    width: auto;
+}
+#header .navbar-brand span {
+    padding-left: 15px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height: 1.4;
+}
+
+#header #navbar .dropdown-menu {
+    border: none !important;
+}
+#header #navbar .dropdown-menu .menu-item-has-children {
+    position: relative;
+}
+
+#header #navbar .dropdown-menu .menu-item-has-children > .dropdown-menu {
+    top: -7px !important;
+    border-right: none;
+    left: 100%;
+}
+#header.header-compact .navbar-header,
+#header.header-fancy .navbar-header {
+    float: left;
+}
+#header.header-compact #navbar,
+#header.header-fancy #navbar {
+    border: none;
+    position: static;
+    float: right;
+    background-color: transparent !important;
+}
+#header.header-compact #navbar .nav > li > a,
+#navbar .nav > li > a {
+    font-size: 12px;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-weight: 400;
+    position: relative;
+    border-right: none;
+    min-width: inherit;
+    background-color: transparent !important;
+    transition: all ease-in-out 0.2s;
+    -webkit-transition: all ease-in-out 0.2s;
+    -moz-transition: all ease-in-out 0.2s;
+}
+@media (min-width: 1199px) {
+    #header.header-compact #navbar .nav > li > a,
+    #header.header-fancy #navbar .nav > li > a {
+        line-height: 20px;
+        padding: 40px 20px;
+    }
+}
+#header.header-compact #navbar .nav > li > a:after,
+#header.header-fancy #navbar .nav > li > a:after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    transition: all ease-in-out 0.2s;
+    -webkit-transition: all ease-in-out 0.2s;
+    -moz-transition: all ease-in-out 0.2s;
+    border-bottom: none;
+}
+#header.header-compact #navbar .nav > li.current-menu-ancestor > a,
+#header.header-fancy #navbar .nav > li.current-menu-ancestor > a,
+#header.header-compact #navbar .nav > li.active > a,
+#header.header-fancy #navbar .nav > li.active > a,
+#header.header-compact #navbar .nav > li:hover > a,
+#header.header-fancy #navbar .nav > li:hover > a,
+#header.header-compact #navbar .nav > li:focus > a,
+#header.header-fancy #navbar .nav > li:focus > a {
+    color: #fdcb2c;
+    background-color: transparent;
+}
+@media (min-width: 1199px) {
+    #header.header-compact #navbar .nav > li.current-menu-ancestor > a:after,
+    #header.header-fancy #navbar .nav > li.current-menu-ancestor > a:after,
+    #header.header-compact #navbar .nav > li.active > a:after,
+    #header.header-fancy #navbar .nav > li.active > a:after,
+    #header.header-compact #navbar .nav > li:hover > a:after,
+    #header.header-fancy #navbar .nav > li:hover > a:after,
+    #header.header-compact #navbar .nav > li:focus > a:after,
+    #header.header-fancy #navbar .nav > li:focus > a:after {
+        border-bottom: 3px solid #fdcb2c;
+    }
+}
+#header .topbar {
+    min-height: 40px;
+    background-color: var(--biru-gelap);
+    border: none;
+}
+
+/* Hapus margin bawaan Bootstrap pada NAVBAR ===================================================================================*/
+.navbar,
+.navbar-nav,
+.navbar-nav > li,
+.navbar-nav > li > a {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+/*========================================================================================================*/
+
+#header .navbar-brand {
+    gap: 1px;
+    background-color: var(--biru-tua);
+}
+
+#header {
+    background-color: var(--biru-tua);
+}
+#comments #respond > .comment-reply-title {
+    background-color: var(--biru-tua);
+}
+
+/* ===========================================================================================================================================
+                                              FOOTER
+======================= */
+.footer {
+    background-color: var(--biru-tua);
+    color: var(--putih);
+    padding-top: 20px;
+    padding-bottom: 0;
+}
+.footer-container {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+    .footer-copyright .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 6px;
+    }
+}
+
+.footer-copyright .container > div {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center;
+    width: 100%;
+}
+
+.footer-copyright {
+    background-color: var(--biru-gelap);
+    color: var(--putih);
+    font-size: 14px;
+}
+
+.footer-copyright .container {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.footer-copyright .text-md-start {
+    font-weight: 600;
+}
+
+.footer-copyright a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer-copyright a:hover {
+    color: #ff6600;
+}
