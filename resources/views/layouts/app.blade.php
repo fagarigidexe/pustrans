@@ -18,7 +18,7 @@
 
 <style id="pustrans-vercel-final-lock">
   html, body { overflow-x: hidden !important; max-width: 100vw !important; }
-  header, nav, .navbar { position: relative !important; z-index: 999 !important; background: #ffffff !important; }
+  header, nav, .navbar { position: relative !important; z-index: 999 !important; }
   .navbar-header { display: flex !important; align-items: center !important; float: none !important; width: auto !important; }
   .navbar-brand { display: inline-flex !important; align-items: center !important; gap: 10px !important; float: none !important; height: auto !important; padding: 8px 0 !important; visibility: visible !important; opacity: 1 !important; color: #0b2c5d !important; text-decoration: none !important; }
   .navbar-brand img { display: inline-block !important; visibility: visible !important; opacity: 1 !important; height: 44px !important; width: auto !important; max-width: none !important; flex: 0 0 auto !important; object-fit: contain !important; }
@@ -39,6 +39,8 @@
     .slide-media img { max-height: 260px !important; }
     .navbar-brand span { white-space: normal !important; }
   }
+  .swiper-button-prev, .swiper-button-next { color: #ffffff !important; background: rgba(11, 44, 93, 0.55); width: 36px; height: 36px; border-radius: 999px; }
+  .swiper-button-prev::after, .swiper-button-next::after { font-size: 15px !important; font-weight: 700; }
 </style>
 </head>
 
