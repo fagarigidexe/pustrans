@@ -411,3 +411,21 @@ section img:not(.poster-webinar):not([class*="poster"]) {
     max-width: 100%;
     object-fit: contain;
 }
+
+/* === Pustrans Vercel visual clamp v2 === */
+header, nav, .navbar {
+    position: relative !important;
+    z-index: 100 !important;
+    background: #ffffff !important;
+}
+.navbar img, nav img, header img {
+    max-height: 48px !important;
+    width: auto !important;
+}
+main img:not([src*="poster"]):not([alt*="poster"]):not([alt*="Poster"]) {
+    max-width: 100% !important;
+    max-height: 360px !important;
+    width: auto !important;
+    height: auto !important;
+    object-fit: contain !important;
+}
