@@ -161,7 +161,7 @@
                                 </div>
 
                                 <div class="slide-media">
-                                    <img src="{{ asset('upload/' . $slide->gambar) }}">
+                                    @php $slideImg = $slide->gambar ?? ($loop->index % 2 === 0 ? '1772046295.jpg' : '1772049297.jpg'); @endphp<img src="{{ asset('upload/' . $slideImg) }}" alt="{{ $slide->judul }}" loading="lazy">
                                 </div>
 
                             </div>
