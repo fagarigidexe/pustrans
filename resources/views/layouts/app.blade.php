@@ -25,38 +25,9 @@
   html, body { overflow-x: hidden !important; max-width: 100vw !important; }
 
   /* Topbar dark hijau terpisah di atas */
-          #header .topbar {
-    background-color: var(--pt-dark) !important;
-    border: none !important;
-    min-height: 36px !important;
-    height: 36px !important;
-    margin: 0 !important;
-    padding: 0 20px !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: flex-end !important;
-    width: 100% !important;
-  }
-  #header .topbar-inner {
-    width: 100% !important;
-    max-width: 100% !important;
-    display: flex !important;
-    justify-content: flex-end !important;
-    align-items: center !important;
-    padding: 0 !important;
-    margin: 0 !important;
-  }
-  #header .topbar-login {
-    color: #ffffff !important;
-    font-size: 11.5px !important;
-    font-weight: 600 !important;
-    letter-spacing: 0.06em !important;
-    text-decoration: none !important;
-    padding: 3px 10px !important;
-    border-radius: 4px !important;
-    margin-left: auto !important;
-    transition: background-color 0.2s ease, color 0.2s ease !important;
-  }
+          #header .topbar { background-color: var(--pt-dark) !important; border: none !important; min-height: 36px !important; height: 36px !important; margin: 0 !important; padding: 0 20px !important; display: flex !important; align-items: center !important; justify-content: flex-start !important; width: 100% !important; }
+  #header .topbar-inner { width: 100% !important; max-width: 100% !important; display: flex !important; justify-content: flex-start !important; align-items: center !important; padding: 0 !important; margin: 0 !important; }
+  #header .topbar-login { color: #ffffff !important; font-size: 11.5px !important; font-weight: 600 !important; letter-spacing: 0.06em !important; text-decoration: none !important; padding: 3px 10px !important; border-radius: 4px !important; margin-right: auto !important; margin-left: 0 !important; transition: background-color 0.2s ease, color 0.2s ease !important; }
   #header .topbar-login:hover,
   #header .topbar-login:focus {
     background-color: rgba(255, 255, 255, 0.14) !important;
@@ -257,6 +228,17 @@
   .custom-slide a[href]:hover {
     background-color: var(--pt-accent) !important;
     color: var(--pt-dark) !important;
+  }
+
+  .webinar,
+  #webinar,
+  .webinar-section,
+  .webinar-banner,
+  .webinar-bg,
+  [class*="webinar"] {
+    background-color: var(--pt-light-blue) !important;
+    background-image: linear-gradient(135deg, var(--pt-light-blue) 0%, #248059 100%) !important;
+    color: #ffffff !important;
   }
 </style>
 </head>
