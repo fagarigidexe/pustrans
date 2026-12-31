@@ -25,13 +25,13 @@
   html, body { overflow-x: hidden !important; max-width: 100vw !important; }
 
   /* Topbar dark hijau terpisah di atas */
-    #header .topbar {
+      #header .topbar {
     background-color: var(--pt-dark) !important;
     border: none !important;
-    min-height: 32px !important;
-    height: auto !important;
+    min-height: 36px !important;
+    height: 36px !important;
     margin: 0 !important;
-    padding: 4px 0 !important;
+    padding: 0 !important;
     display: flex !important;
     align-items: center !important;
   }
@@ -40,6 +40,8 @@
     display: flex !important;
     justify-content: flex-end !important;
     align-items: center !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
   }
   #header .topbar-login {
     color: #ffffff !important;
@@ -49,6 +51,7 @@
     text-decoration: none !important;
     padding: 2px 8px !important;
     border-radius: 4px !important;
+    margin-left: auto !important;
     transition: background-color 0.2s ease, color 0.2s ease !important;
   }
   #header .topbar-login:hover,
@@ -56,6 +59,8 @@
     background-color: rgba(255, 255, 255, 0.14) !important;
     color: var(--pt-accent) !important;
   }
+
+  
 
   /* Bar utama header: hijau seidentitas, lebih lega atas-bawah */
   header, #header, nav.navbar, .navbar {
@@ -65,16 +70,7 @@
     border: none !important;
     margin-bottom: 0 !important;
   }
-  #header .container {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: space-between !important;
-    gap: 18px !important;
-    flex-wrap: nowrap !important;
-    padding-top: 12px !important;
-    padding-bottom: 12px !important;
-    min-height: 76px !important;
-  }
+  #header .container { display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 20px !important; flex-wrap: nowrap !important; padding-top: 18px !important; padding-bottom: 18px !important; min-height: 92px !important; }
   #header .container::before,
   #header .container::after,
   .navbar-header::before,
@@ -141,14 +137,7 @@
     float: none !important;
     margin: 0 !important;
   }
-  #menu-menu-utama > li > a {
-    color: #ffffff !important;
-    background-color: transparent !important;
-    white-space: nowrap !important;
-    padding: 13px 15px !important;
-    border-radius: 7px !important;
-    transition: background-color 0.2s ease, color 0.2s ease !important;
-  }
+  #menu-menu-utama > li > a { color: #ffffff !important; background-color: transparent !important; white-space: nowrap !important; padding: 15px 16px !important; border-radius: 7px !important; transition: background-color 0.2s ease, color 0.2s ease !important; }
   #menu-menu-utama > li > a:hover,
   #menu-menu-utama > li > a:focus,
   #menu-menu-utama > li.active > a,
@@ -189,7 +178,7 @@
     padding-top: 40px !important;
     padding-bottom: 40px !important;
   }
-  .footer-copyright { background-color: var(--pt-dark) !important; color: #ffffff !important; padding-top: 8px !important; padding-bottom: 8px !important; min-height: 36px !important; }
+  .footer-copyright { background-color: var(--pt-dark) !important; color: #ffffff !important; min-height: 36px !important; height: 36px !important; padding: 0 !important; display: flex !important; align-items: center !important; }
         .footer-copyright .container,
   .footer-bottom-bar {
     display: flex !important;
@@ -210,7 +199,7 @@
   .footer-copyright .a-navbar:hover { color: var(--pt-accent) !important; }
 
   @media (max-width: 991px) {
-    #header .container { flex-wrap: wrap !important; padding-top: 10px !important; padding-bottom: 10px !important; }
+    #header .container { display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 20px !important; flex-wrap: nowrap !important; padding-top: 18px !important; padding-bottom: 18px !important; min-height: 92px !important; }
     .navbar-toggle { display: inline-flex !important; flex-direction: column; justify-content: center; gap: 4px; padding: 9px 11px !important; }
     #navbar.navbar-collapse.collapse:not(.in):not(.show) { display: none !important; }
     #navbar.navbar-collapse.in,
