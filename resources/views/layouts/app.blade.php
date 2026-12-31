@@ -21,7 +21,7 @@
   header, nav, .navbar { position: relative !important; z-index: 999 !important; background: #ffffff !important; }
   .navbar-header { display: flex !important; align-items: center !important; float: none !important; width: auto !important; }
   .navbar-brand { display: inline-flex !important; align-items: center !important; gap: 10px !important; float: none !important; height: auto !important; padding-top: 8px !important; padding-bottom: 8px !important; visibility: visible !important; opacity: 1 !important; color: #0b2c5d !important; text-decoration: none !important; }
-  .navbar-brand img { display: inline-block !important; visibility: visible !important; opacity: 1 !important; height: 48px !important; width: auto !important; max-width: 140px !important; object-fit: contain !important; }
+  .navbar-brand img { display: inline-block !important; visibility: visible !important; opacity: 1 !important; height: 46px !important; width: auto !important; max-width: none !important; flex: 0 0 auto !important; object-fit: contain !important; }
   .navbar-brand span { display: inline-block !important; font-size: 13px !important; line-height: 1.25 !important; font-weight: 600 !important; color: #0b2c5d !important; white-space: nowrap !important; }
   main { position: relative !important; z-index: 1 !important; clear: both !important; }
   .custom-slide { display: flex !important; align-items: stretch !important; min-height: 340px !important; height: auto !important; overflow: hidden !important; visibility: visible !important; opacity: 1 !important; }
