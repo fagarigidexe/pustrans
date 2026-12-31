@@ -86,6 +86,27 @@
             margin-bottom: 25px;
         }
     }
+
+    /* === Pustrans Vercel webinar clamp === */
+    .webinar-section {
+        position: relative;
+        z-index: 1;
+        overflow: hidden;
+        background-color: var(--biru-tua, #0b2c5d);
+        background-image: linear-gradient(135deg, #0b2c5d 0%, #13468f 100%) !important;
+    }
+    .webinar-section img {
+        max-width: 100% !important;
+        max-height: 420px !important;
+        width: auto !important;
+        height: auto !important;
+        object-fit: contain !important;
+    }
+    .webinar-section .webinar-img {
+        width: 100% !important;
+        max-height: 420px !important;
+        object-fit: contain !important;
+    }
 </style>
 
 
