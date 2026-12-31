@@ -95,30 +95,19 @@ footer,
     border: none !important;
     box-shadow: none !important;
 }
-/* Full-bleed dark green top login strip (no top gap) */
-html,
-body {
-    margin-top: 0 !important;
-    padding-top: 0 !important;
-}
-
-.top-login-bar,
+/* Bar LOGIN paling atas: 100% lebar penuh, dark hijau rata kiri-kanan */
+body > div:first-child:has(a[href*="login"]),
+.login-top-bar,
 .topbar-login,
-.top-strip,
-.login-bar,
-[class*="top-bar"],
-[class*="topbar"] {
-    position: relative;
-    top: 0 !important;
+.top-login-bar,
+.top-strip {
+    display: flex !important;
+    align-items: center !important;
+    width: 100% !important;
+    max-width: 100% !important;
     margin: 0 !important;
-    padding: 8px 18px !important;
+    padding: 8px 20px !important;
     background-color: #0b2d1f !important;
-    border-top: 0 !important;
+    border-radius: 0 !important;
     box-shadow: none !important;
-}
-
-/* Jika ada wrapper di atas .top-login-bar yang bikin celah */
-body > div:first-child:not(header):not(.navbar) {
-    margin-top: 0 !important;
-    padding-top: 0 !important;
 }
