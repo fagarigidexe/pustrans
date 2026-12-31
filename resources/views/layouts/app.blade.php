@@ -7,7 +7,8 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" type='image/x-icon' href="{{ asset('img/Logo_Unand.png') }}" />
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('img/Logo_Unand.png') }}?v=4">
+    <link rel="shortcut icon" type="image/png" href="{{ asset('img/Logo_Unand.png') }}?v=4">
 
     <link rel="stylesheet" href="{{ asset('css/responsive.css') }}">
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
