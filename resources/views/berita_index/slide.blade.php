@@ -147,8 +147,8 @@
 
             <div class="swiper mySwiper">
                 <div class="swiper-wrapper">
-
-                    @foreach ($slider as $slide)
+@if (!empty($slider) && count($slider) > 0)
+@foreach ($slider as $slide)
                         <div class="swiper-slide">
                             <div class="custom-slide">
 
@@ -167,8 +167,8 @@
                             </div>
                         </div>
                     @endforeach
-
-                </div>
+@endif
+</div>
 
                 <div class="swiper-button-prev"></div>
                 <div class="swiper-button-next"></div>
