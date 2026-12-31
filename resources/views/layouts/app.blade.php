@@ -25,23 +25,26 @@
   html, body { overflow-x: hidden !important; max-width: 100vw !important; }
 
   /* Topbar dark hijau terpisah di atas */
-      #header .topbar {
+        #header .topbar {
     background-color: var(--pt-dark) !important;
     border: none !important;
     min-height: 36px !important;
     height: 36px !important;
     margin: 0 !important;
-    padding: 0 !important;
+    padding: 0 20px !important;
     display: flex !important;
     align-items: center !important;
+    justify-content: flex-end !important;
+    width: 100% !important;
   }
   #header .topbar-inner {
     width: 100% !important;
+    max-width: 100% !important;
     display: flex !important;
     justify-content: flex-end !important;
     align-items: center !important;
-    padding-top: 0 !important;
-    padding-bottom: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
   }
   #header .topbar-login {
     color: #ffffff !important;
@@ -49,7 +52,7 @@
     font-weight: 600 !important;
     letter-spacing: 0.06em !important;
     text-decoration: none !important;
-    padding: 2px 8px !important;
+    padding: 3px 10px !important;
     border-radius: 4px !important;
     margin-left: auto !important;
     transition: background-color 0.2s ease, color 0.2s ease !important;
@@ -59,6 +62,8 @@
     background-color: rgba(255, 255, 255, 0.14) !important;
     color: var(--pt-accent) !important;
   }
+
+  
 
   
 
@@ -213,6 +218,43 @@
     #menu-menu-utama > li { width: 100% !important; }
     .custom-slide { flex-direction: column !important; }
     .navbar-brand span { white-space: normal !important; }
+  }
+
+  .custom-slide,
+  .swiper-slide .slide-content,
+  .swiper-slide .slide-caption,
+  .swiper-slide [class*="overlay"],
+  .swiper-slide [class*="caption"],
+  .slide-text-box,
+  .hero-caption {
+    background-color: var(--pt-dark) !important;
+    background: linear-gradient(135deg, rgba(11, 59, 40, 0.96) 0%, rgba(27, 107, 74, 0.92) 100%) !important;
+    color: #ffffff !important;
+  }
+  .swiper-slide h1, .swiper-slide h2, .swiper-slide h3, .swiper-slide p, .swiper-slide span,
+  .custom-slide h1, .custom-slide h2, .custom-slide h3, .custom-slide p {
+    color: #ffffff !important;
+    background: transparent !important;
+  }
+  .swiper-slide a[href],
+  .custom-slide a[href],
+  .btn-selengkapnya,
+  .read-more {
+    background-color: var(--pt-light-blue) !important;
+    color: #ffffff !important;
+    border: 1px solid var(--pt-accent) !important;
+    border-radius: 6px !important;
+    padding: 8px 14px !important;
+    text-decoration: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    transition: background-color 0.2s ease, color 0.2s ease !important;
+  }
+  .swiper-slide a[href]:hover,
+  .custom-slide a[href]:hover {
+    background-color: var(--pt-accent) !important;
+    color: var(--pt-dark) !important;
   }
 </style>
 </head>
